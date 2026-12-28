@@ -1,0 +1,24 @@
+{
+  "gentoo_minus_adelie_grams": {
+    "n": [
+      61,
+      73
+    ],
+    "difference": 1441.34,
+    "percentile_95": [
+      1331.14,
+      1550.11
+    ]
+  },
+  "goalkeeper_minus_centre_back_years": {
+    "n": [
+      143,
+      362
+    ],
+    "difference": 0.72,
+    "percentile_95": [
+      -0.25,
+      1.73
+    ]
+  }
+}
