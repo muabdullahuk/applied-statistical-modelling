@@ -25,4 +25,4 @@ python study.py /path/to/penguins_size_modified.csv /path/to/football_players_FI
 
 ## Provenance and scope
 
-New Python analysis of two datasets used in a group statistics assignment. The workflow was developed with AI assistance. The group report, teammate-authored R analysis and underlying records are excluded.
+New Python analysis of two datasets used in a group statistics assignment. The group report, teammate-authored R analysis and underlying records are excluded.
