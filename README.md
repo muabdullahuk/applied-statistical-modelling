@@ -1,5 +1,7 @@
 # Sampling uncertainty across two datasets
 
+![Mean differences and 95% bootstrap intervals](figure.svg)
+
 Two contrasts illustrate how much uncertainty a point estimate can hide. Each interval uses 5,000 within-group bootstrap resamples with a fixed seed of 42.
 
 | Mean difference | Group sizes | Estimate | 95% percentile interval |
@@ -12,6 +14,12 @@ The player interval includes zero. The data do not resolve even the direction of
 ## Data contract
 
 The modified penguin CSV uses species and body_mass_g. The football workbook uses Age and Position 1 (GK or CB). The code reads the first sheet and never emits individual names.
+
+## Reading the intervals
+
+The two panels use different units and independent scales. Dots mark sample mean differences. Lines join the 2.5th and 97.5th bootstrap percentiles. Adding a constant to every observation in both groups should leave the contrast unchanged. The test suite verifies this property.
+
+The chart can be regenerated without private records. Install the optional plotting dependency with `python -m pip install matplotlib==3.10.8` and run `python figure.py` from the repository root.
 
 ## Run locally
 
