@@ -6,6 +6,9 @@ import pandas as pd
 
 
 def contrast(a, b, draws=5000):
+    a, b = np.asarray(a, dtype=float), np.asarray(b, dtype=float)
+    if any(x.ndim != 1 or not np.isfinite(x).all() for x in (a, b)):
+        raise ValueError("Expected finite one-dimensional samples")
     if min(len(a),len(b)) < 2:
         raise ValueError('Need two or more observations per group')
     rng = np.random.default_rng(42)
