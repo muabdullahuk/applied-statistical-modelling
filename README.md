@@ -11,6 +11,19 @@ Two contrasts illustrate how much uncertainty a point estimate can hide. Each in
 
 The player interval includes zero. The data do not resolve even the direction of that age difference with much precision. Both analyses exclude missing outcomes. Resampling assumes independent observations within groups and does not adjust for selection, club clustering or covariates.
 
+## Reproduce the direction of a contrast
+
+The order of the groups sets the sign. With the repository dependencies installed, run this example without either original dataset.
+
+```python
+from study import contrast
+result = contrast([4, 6, 8], [1, 3, 5])
+assert result["difference"] == 3
+print(result)
+```
+
+The group means are 6 and 3. Reversing the groups changes the estimated difference to −3. The interval measures variation from resampling observations within each group.
+
 ## Data contract
 
 The modified penguin CSV uses species and body_mass_g. The football workbook uses Age and Position 1 (GK or CB). The code reads the first sheet and never emits individual names.
